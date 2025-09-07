@@ -1,0 +1,103 @@
+MODULE_ID,ROLE,CONTENT_OR_CONDITION
+001,id,odd_main_module
+001,definition_type,odd
+001,reference,taxonomy_example.csv
+001,title-EN,ODD for ADS v0.23
+001,title-JP,ADS v0.23 向け ODD
+001,include_or,"road_type: [town_expressway, town_collector, town_arterial]"
+001,exclude_or,bad_weather: true
+001,exclude_or,bad_connectivity: true
+001,exclude_or,road_type: [town_expressway]; zone_type: [work_zone]
+002,id,bad_weather_module
+002,definition_type,module
+002,labels,bad_weather
+002,include_and,"rain_intensity_type: [convective, orographic]"
+003,id,bad_connectivity_module
+003,definition_type,module
+003,labels,bad_connectivity
+003,include_or,downlink_latency: > 10 msec; downlink_throughput: < 1 Mbps
+
+004,id,tunnel_restriction_module
+004,definition_type,module
+004,labels,tunnel
+004,exclude_or,zone_type: [tunnel]
+
+005,id,fog_module
+005,definition_type,module
+005,labels,fog
+005,include_and,visibility_level: [low]
+
+006,id,railroad_crossing_module
+006,definition_type,module
+006,labels,railroad_crossing
+006,exclude_or,infrastructure_feature: [railroad_crossing]
+
+007,id,intersection_module
+007,definition_type,module
+007,labels,intersection
+007,include_or,infrastructure_feature: [intersection]
+
+008,id,bicycle_lane_module
+008,definition_type,module
+008,labels,bicycle_lane
+008,include_or,road_feature: [bicycle_lane]
+
+009,id,heavy_rain_module
+009,definition_type,module
+009,labels,heavy_rain
+009,include_and,rain_intensity_type: [convective]
+
+010,id,strong_wind_module
+010,definition_type,module
+010,labels,strong_wind
+010,include_or,wind_speed_level: [high]
+
+011,id,snow_module
+011,definition_type,module
+011,labels,snow
+011,include_or,precipitation_type: [snow]
+
+012,id,nighttime_module
+012,definition_type,module
+012,labels,night
+012,include_or,time_of_day: [night]
+
+013,id,daytime_module
+013,definition_type,module
+013,labels,day
+013,include_or,time_of_day: [day]
+
+014,id,work_zone_module
+014,definition_type,module
+014,labels,work_zone_label
+014,include_or,zone_type: [work_zone]
+
+015,id,expressway_only_module
+015,definition_type,module
+015,labels,expressway_only
+015,include_or,road_type: [town_expressway]
+
+016,id,arterial_road_module
+016,definition_type,module
+016,labels,arterial
+016,include_or,road_type: [town_arterial]
+
+017,id,collector_road_module
+017,definition_type,module
+017,labels,collector
+017,include_or,road_type: [town_collector]
+
+018,id,low_connectivity_module
+018,definition_type,module
+018,labels,low_connectivity
+018,include_or,downlink_throughput: < 2 Mbps
+
+019,id,high_latency_module
+019,definition_type,module
+019,labels,high_latency
+019,include_or,downlink_latency: > 50 msec
+
+020,id,urban_canyon_module
+020,definition_type,module
+020,labels,urban_canyon
+020,include_or,gnss_signal_quality: [poor]

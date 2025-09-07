@@ -1,0 +1,141 @@
+#root, body, html {
+  background: #ffffff;
+  color: #111111;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 8px 12px;
+  align-items: start;
+  max-width: 920px;
+}
+
+.form-grid input,
+.form-grid textarea,
+.form-grid select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.list-reset {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-reset > li {
+  margin: 8px 0;
+}
+
+.details pre {
+  background: #0d1117;
+  color: #c9d1d9;
+  padding: 12px;
+  overflow: auto;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+}
+
+.summary {
+  cursor: pointer;
+}
+
+.selectTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  color: #111;
+}
+
+.optionPanel {
+  margin-top: 8px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+  max-height: 280px;
+  overflow: auto;
+  padding: 8px 10px;
+}
+
+.optionGroup {
+  margin-bottom: 10px;
+}
+
+.optionGroupTitle {
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.optionList {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.optionList li {
+  margin: 4px 0;
+}
+
+.searchInput {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.searchInput::placeholder {
+  color: #666666;
+}
+
+.read-the-docs {
+  color: #888;
+}

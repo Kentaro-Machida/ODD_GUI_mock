@@ -1,0 +1,30 @@
+# OS / misc
+.DS_Store
+*.log
+
+# Env
+.env
+.env.*
+
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs / coverage
+backend/dist/
+frontend/dist/
+backend/coverage/
+frontend/coverage/
+
+# Database (ignore heavy runtime DB files, keep schema etc.)
+database/*.db
+database/*.db-shm
+database/*.db-wal
+database/*.sqlite*
+
+# Vite / dev artifacts
+frontend/dev.log
+
+# Editor/IDE
+.vscode/
+.idea/
